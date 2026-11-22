@@ -85,12 +85,15 @@ medical-waste-management-classification/
 ├── README.md
 ├── requirements.txt
 ├── dataset_sample/
-├── Model 1 - MobileNetV2/
-├── Model 2 - VGG16/
-├── Model 3 - DenseNet121/
-├── Model 4 - InceptionV3/
-├── Model 5 - EfficientNetB0/
+├── models/
+│   ├── mobilenetv2/        # mobilenetv2.ipynb + mobilenetv2.py
+│   ├── vgg16/
+│   ├── densenet121/
+│   ├── inceptionv3/
+│   └── efficientnetb0/
 └── results/
+    ├── comparison/         # cross-model comparison graphs
+    └── <model>/            # accuracy, loss and confusion-matrix plots per model
 ```
 
 ---
@@ -100,7 +103,7 @@ medical-waste-management-classification/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/medical-waste-management-classification.git
+git clone https://github.com/ayushi-n/medical-waste-management-classification.git
 ```
 
 Navigate into the project directory:
@@ -121,7 +124,7 @@ pip install -r requirements.txt
 
 1. Clone the repository.
 2. Install the required dependencies.
-3. Open any model notebook (`.ipynb`) using Jupyter Notebook or Google Colab.
+3. Open any model notebook in `models/` (for example `models/densenet121/densenet121.ipynb`) using Jupyter Notebook or Google Colab.
 4. Execute the notebook cells sequentially.
 5. Train the selected CNN model.
 6. Evaluate the model performance.
@@ -163,6 +166,10 @@ Performance comparison includes:
 - F1 Score
 - Overall Model Performance
 
+![Overall performance of the five CNN models](results/comparison/models_overall_performance_comparison.png)
+
+![Precision and recall of the five CNN models](results/comparison/models_precision_recall_comparison.png)
+
 ---
 
 # Future Improvements
@@ -195,6 +202,12 @@ B.Tech in Artificial Intelligence and Robotics
 Dayananda Sagar University
 
 GitHub: https://github.com/ayushi-n
+
+---
+
+# License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
