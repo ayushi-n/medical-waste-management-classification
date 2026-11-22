@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and trained weights (too large for git)
+dataset/
+data/
+*.h5
+*.keras
+*.pt
+*.pth
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
