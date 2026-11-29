@@ -166,9 +166,21 @@ Performance comparison includes:
 - F1 Score
 - Overall Model Performance
 
-![Overall performance of the five CNN models](results/comparison/models_overall_performance_comparison.png)
+### Results
 
-![Precision and recall of the five CNN models](results/comparison/models_precision_recall_comparison.png)
+Test accuracy on 1,920 held-out images (23 classes):
+
+| Model | Test accuracy |
+|---|---|
+| DenseNet121 | **90.6%** |
+| InceptionV3 | 89.5% |
+| EfficientNetB0 | 89.5% |
+| MobileNetV2 | 83.4% |
+| VGG16 | 79.9% |
+
+DenseNet121 performed best. Per-model accuracy, loss and confusion-matrix plots are in
+[`results/`](results/), and the full training logs are in each model's notebook in
+[`models/`](models/).
 
 ---
 
